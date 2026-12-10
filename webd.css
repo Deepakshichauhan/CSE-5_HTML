@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  color: aqua;
+}
+h1 {
+  :rgb(0, 255, 47);
+}
+#thisisid {
+  font-size: larger;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
