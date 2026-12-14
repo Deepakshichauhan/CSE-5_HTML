@@ -1,0 +1,38 @@
+/* h1 {
+  background-color: aqua;
+} */
+/* #hello{
+    background-color:brown;
+} */
+/* .thisisclass{
+background-color:blanchedalmond
+ }
+  */
+* {
+  margin: 0px;
+  padding: 0px;
+}
+h1 {
+  margin-top: 60px;
+  background-color: aqua;
+  /* position:relative;
+    right:50px; */
+}
+h2 {
+  background-color: rgb(89, 0, 255);
+  position: relative;
+  top: 10px;
+  left: 50px;
+  bottom: 50px;
+}
+h3 {
+  background-color: brown;
+  position: fixed;
+  top: 0px;
+}
+h4 {
+  margin-top: 50px;
+}
+p {
+  margin-top: 50px;
+}
