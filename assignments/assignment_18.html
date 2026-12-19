@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <center>
+      <header>
+        <h1 style="background-color: blue">ABC College Admission 2026</h1>
+      </header>
+      <h2>Courses and Fees</h2>
+      <table cellpadding="5" cellspacing="0" border="1" width="400px">
+        <title>Available Courses</title>
+        <thead style="background-color: rgb(110, 198, 167)">
+          <tr>
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>&#8377; 90,000</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>&#8377; 45,000</td>
+          </tr>
+        </tbody>
+      </table>
+      <br />
+      <form>
+        <fieldset style="width: fit-content">
+          <legend>Application Form</legend>
+          <label for="name">Name:</label><br />
+          <input
+            id="name"
+            type="text"
+            name="fname"
+            maxlength="20"
+            minlength="5"
+            required
+          /><br /><br />
+          <label for="email">Email:</label><br />
+          <input id="email" type="email" name="Email" required />
+          <br /><br />
+          <label for="course">Course:</label><br />
+          <select name="selected_course" id="course" required>
+            <option value="cse">CSE</option>
+            <option value="data science">Data science</option>
+            <option value="aiml">AIML</option>
+            <option value="" disabled selected>B.Tech CSE</option></select
+          ><br /><br />
+          <label for="message">Statement:</label><br />
+          <textarea cols="50" rows="4" name="statement" id="message"></textarea>
+          <br /><br />
+          <button name="form_register" value="sumbit" type="submit">
+            Apply
+          </button>
+        </fieldset>
+      </form>
+      <p style="background-color: blue; text-align: center">
+        &copy; 2026 ABC College
+      </p>
+    </center>
+  </body>
+</html>
