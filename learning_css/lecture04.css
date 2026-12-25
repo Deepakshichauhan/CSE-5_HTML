@@ -1,0 +1,43 @@
+.container {
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  height: 500px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+/* .box {
+  width: 100px; 
+   height: 100px; 
+}  */
+.first {
+  background-color: red;
+  /* flex-grow: 0; */
+  /* flex-shrink: 1; */
+  /* flex-basis:50px; */
+  /* flex: 1; */
+  /* flex: auto; */
+  /* flex: initial; */
+  /* flex:initial is by default is has flex-grow:0;flex-shrink:1:flex-basis:auto; */
+}
+.second {
+  background-color: green;
+  /* flex-grow: 1; */
+  /* flex-shrink: 2; */
+  flex-basis: 100px;
+}
+.third {
+  background-color: pink;
+  /* flex-grow: 2; */
+  /* flex-shrink: 3; */
+  /* align-self: flex-start; */
+  flex-basis: 100px;
+}
+.fourth {
+  background-color: brown;
+  /* flex-grow: 3; */
+  /* flex-shrink: 4; */
+  flex-basis: 100px;
+}
