@@ -1,0 +1,24 @@
+body {
+  background-color: black;
+  text-align: center;
+}
+.outer_container {
+  width: 300px;
+  height: 200px;
+  background-color: white;
+  border-radius: 3px;
+  position: relative;
+  text-align: center;
+}
+.inner_container {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: red;
+  /* i need to align the red circle to the center of the outer container box so i need to use 
+position:absolute so that it can set it's position wrt the parent element which is outer container right now and for that the outer container need to we relative or stichy or fixed ok
+ */
+  position: absolute;
+  left: 100px;
+  top: 50px;
+}
