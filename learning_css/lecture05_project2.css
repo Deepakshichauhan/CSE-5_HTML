@@ -46,3 +46,32 @@
   width: 200px;
   background-color: yellow;
 } */
+.outer {
+  display: flex;
+  height: 400px;
+  gap: 10px;
+  /* background-color: pink; */
+}
+.inner {
+  box-sizing: border-box;
+  /* background-color: red; */
+  height: 200px;
+  width: 100px;
+  gap: 10px;
+}
+.container1 {
+  background-color: brown;
+}
+.container2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.inner1 {
+  height: 100px;
+  background-color: rgb(217, 195, 70);
+}
+.inner2 {
+  height: 100px;
+  background-color: rgb(98, 177, 41);
+}
