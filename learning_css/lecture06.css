@@ -1,0 +1,37 @@
+.container {
+  width: 300px;
+  height: 300px;
+  background-color: aqua;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+/* @media screen and (max-width: 800px) {
+  .container {
+    background-color: red;
+    /* font-size: 20px; */
+/* so i am not changing the font-weight and width and height so they will remain same only those properties are written over ther are only overridethe original one ok understand it otherwise watch the lecture
+  }
+}
+@media screen and (max-width: 600px) {
+  .container {
+    /* height: 200px;
+    width: 200px; */
+/* font-weight: 400;
+    font-size: 40px;
+    background-color: mediumseagreen; */
+/* }
+}  */
+/* lets see mobile first approach */
+@media screen and (min-width: 600px) {
+  .container {
+    background-color: brown;
+    font-weight: 500;
+  }
+}
+@media screen and (min-width: 900px) {
+  .container {
+    background-color: mediumpurple;
+    font-weight: 300;
+  }
+}
