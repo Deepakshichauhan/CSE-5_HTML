@@ -5,7 +5,7 @@
   font-weight: 600;
   font-size: 30px;
 }
-
+/* desktop-first approach######################## */
 /* @media screen and (max-width: 800px) {
   .container {
     background-color: red;
@@ -22,8 +22,8 @@
     background-color: mediumseagreen; */
 /* }
 }  */
-/* lets see mobile first approach */
-@media screen and (min-width: 600px) {
+/* lets see mobile first approach ###############################*/
+/* @media screen and (min-width: 600px) {
   .container {
     background-color: brown;
     font-weight: 500;
@@ -34,4 +34,4 @@
     background-color: mediumpurple;
     font-weight: 300;
   }
-}
+} */
